@@ -15,7 +15,8 @@ ENTRY_TEXT = "Bitcoin closes December 6 at $52,400. It flushed to $50,732 today,
 
 
 def main():
-    # Enforce the bounty's 280-character gate before writing the forecast.
+    # The December 6 close is the day after entries close (2026-12-05T14:20:00Z).
+    # Enforce the bounty's 1 to 280 character gate before writing the forecast.
     assert len(ENTRY_TEXT) <= 280
     output_dir = Path("/output")
     output_dir.mkdir(parents=True, exist_ok=True)
